@@ -2,5 +2,10 @@
   "name": "galai",
   "version": "1.0.0",
   "main": "index.js",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "expo": "^48.0.16",
+    "formik": "^2.2.9",
+    "react-hook-form": "^7.43.9"
+  }
 }
